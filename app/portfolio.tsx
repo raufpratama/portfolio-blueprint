@@ -303,9 +303,12 @@ function Hero() {
             <span className="font-mono text-label-sm font-semibold uppercase">{t("hero.status")}</span>
           </div>
 
-          <h1 className="text-balance text-display-sm text-on-surface md:text-display-lg">
-            Technical Lead &amp; Frontend / Mobile Engineer
-          </h1>
+          <div className="flex flex-col gap-2">
+            <h1 className="text-balance text-display-sm text-on-surface md:text-display-lg">Rauf Pratama</h1>
+            <p className="text-balance text-headline-sm text-on-surface-variant md:text-headline-lg">
+              Technical Lead &amp; Frontend / Mobile Engineer
+            </p>
+          </div>
 
           <p className="max-w-prose text-pretty text-body-lg text-on-surface-variant">{t("hero.summary")}</p>
 

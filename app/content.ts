@@ -35,7 +35,8 @@ export const i18n = {
     "metrics.oss": "Spesialisasi Inti TypeScript",
     "expertise.eyebrow": "[◇] MATRIKS KAPABILITAS",
     "expertise.title": "Keahlian Inti",
-    "expertise.subtitle": "6 domain rekayasa inti untuk aplikasi web & mobile skala produksi.",
+    "expertise.subtitle":
+      "6 domain rekayasa inti untuk aplikasi web & mobile skala produksi.",
     "expertise.1.title": "Arsitektur Frontend",
     "expertise.1.desc":
       "Merancang struktur kode frontend skalabel, arsitektur monorepo, dan sistem komponen React + TypeScript.",
@@ -53,20 +54,28 @@ export const i18n = {
       "Menulis unit test & UI test untuk mendeteksi malfungsi, serta mengotomasi deployment di GitLab & GitHub.",
     "expertise.6.title": "API, Auth & Pembayaran",
     "expertise.6.desc":
-      "Integrasi RESTful API, GraphQL, Node.js, autentikasi OAuth 2.0, dan gateway pembayaran seperti OVO.",
+      "Integrasi RESTful API, GraphQL, Node.js, autentikasi OAuth 2.0, dan gateway pembayaran seperti Xendit dan Doku.",
     "projects.eyebrow": "[◆] STUDI KASUS PRODUKSI",
     "projects.title": "Proyek Unggulan & SDK",
-    "projects.subtitle": "Studi kasus produksi web & mobile serta contoh arsitektur kode.",
-    "projects.1.tag": "PROYEK 01 // FINTECH & MONOREPO",
+    "projects.subtitle":
+      "Studi kasus produksi web & mobile serta contoh arsitektur kode.",
+    "projects.1.tag": "PROYEK 01 // DEALER MOBIL & FINTECH",
     "projects.1.desc":
-      "Menginisiasi dan membangun frontend aplikasi keuangan internal Petty Cash di SiCepat Ekspres menggunakan React, TypeScript monorepo, Material UI, Ant Design, dan Emotion.",
-    "projects.2.tag": "PROYEK 02 // MOBILE COMMERCE",
+      "Aplikasi mobile broom.id untuk dealer mobil bekas: kelola stok mobil, verifikasi showroom & unit, jual ke sesama showroom, hingga akses modal tambahan lewat Broom Buyback.",
+    "projects.2.tag": "PROYEK 02 // FINTECH & MONOREPO",
     "projects.2.desc":
-      "Merilis aplikasi self pick-up Wizy (App Store & Google Play, React Native 0.60, Redux, OAuth 2.0, OVO) serta aplikasi mobile Qalboo dengan unit/UI test dan otomasi CI/CD.",
+      "Menginisiasi dan membangun frontend aplikasi keuangan internal Petty Cash di SiCepat Ekspres menggunakan React, TypeScript monorepo, Material UI, Ant Design, dan Emotion.",
+    "projects.3.tag": "PROYEK 03 // MOBILE COMMERCE",
+    "projects.3.desc":
+      "Merilis aplikasi self pick-up Wizy (App Store & Google Play, React Native 0.60, Redux, OAuth 2.0, Xendit, Doku) serta aplikasi mobile Qalboo dengan unit/UI test dan otomasi CI/CD.",
+    "projects.4.tag": "PROYEK 04 // INTERNAL TOOL",
+    "projects.4.desc":
+      "Aplikasi web internal berbasis Next.js untuk menjalankan proses back-office dan menyusun laporan operasional dalam satu dashboard, dengan lapisan BFF (Backend for Frontend) dan deployment otomatis lewat CI/CD.",
     "terminal.title": "Output Terminal",
     "arch.eyebrow": "[▲] DATASHEET REKAYASA",
     "arch.title": "Spesifikasi Teknis & Arsitektur",
-    "arch.subtitle": "Matriks teknologi terverifikasi & topologi pengiriman aplikasi.",
+    "arch.subtitle":
+      "Matriks teknologi terverifikasi & topologi pengiriman aplikasi.",
     "arch.th.param": "Parameter",
     "arch.th.measured": "Keahlian Utama",
     "arch.th.baseline": "Cakupan / Target",
@@ -75,8 +84,9 @@ export const i18n = {
     "arch.ascii.title": "ARSITEKTUR ASCII // WEB, MOBILE & CI/CD",
     "exp.eyebrow": "[■] LOG KARIER & RILIS",
     "exp.title": "Riwayat Pengalaman",
-    "exp.subtitle": "7+ tahun perjalanan karier di web, mobile, dan kepemimpinan teknis.",
-    "exp.1.period": "DES 2023 — SEKARANG",
+    "exp.subtitle":
+      "7+ tahun perjalanan karier di web, mobile, dan kepemimpinan teknis.",
+    "exp.1.period": "JUL 2023 — DES 2026",
     "exp.1.desc":
       "Memimpin pengembangan frontend, menyempurnakan kebutuhan produk, mentoring engineer senior & junior, memecah task Jira, menyusun laporan performa bulanan, serta meriset teknologi baru (sebelumnya Senior Frontend Developer Jul–Des 2023).",
     "exp.2.desc":
@@ -84,28 +94,32 @@ export const i18n = {
     "exp.3.desc":
       "Menginisiasi dan membangun frontend aplikasi keuangan Petty Cash menggunakan React, TypeScript, monorepo, Material UI, PrimeReact, Ant Design, Emotion, SCSS, serta mewawancarai kandidat frontend.",
     "exp.4.desc":
-      "Membangun aplikasi self pick-up Wizy di App Store & Google Play (React Native 0.60, Redux, OAuth 2.0, OVO), sistem back-office Irvins di Delos, sistem antrean Eatsy, dan platform commerce GOAPP.",
+      "Membangun aplikasi self pick-up Wizy di App Store & Google Play (React Native 0.60, Redux, OAuth 2.0, Xendit, Doku), sistem back-office Irvins di Delos, sistem antrean Eatsy, dan platform commerce GOAPP.",
     "notes.eyebrow": "[▲] TULISAN TEKNIS & CATATAN",
     "notes.title": "Catatan Rekayasa",
-    "notes.subtitle": "Catatan praktis seputar arsitektur frontend, React Native, dan kepemimpinan tim.",
+    "notes.subtitle":
+      "Catatan praktis seputar arsitektur frontend, React Native, dan kepemimpinan tim.",
     "notes.1.meta": "DES 2026 // 8 MENIT BACA",
     "notes.1.title": "Menskalakan Tim Frontend dengan Monorepo & Standar Kode",
     "notes.1.desc":
       "Menata struktur kode, memecah spesifikasi produk menjadi task Jira, dan menjaga kualitas lewat code review.",
     "notes.2.meta": "OKT 2026 // 6 MENIT BACA",
-    "notes.2.title": "Merilis Aplikasi React Native dengan OAuth 2.0 & OVO",
+    "notes.2.title":
+      "Merilis Aplikasi React Native dengan OAuth 2.0, Xendit & Doku",
     "notes.2.desc":
       "Pelajaran merilis aplikasi self pick-up ke App Store & Google Play dengan Redux, RESTful API, dan payment gateway.",
     "notes.3.meta": "AGU 2026 // 10 MENIT BACA",
     "notes.3.title": "Otomasi Unit & UI Test di Pipeline CI/CD Mobile",
-    "notes.3.desc": "Mencegah regresi di Android dan iOS menggunakan otomasi pengujian dan pipeline GitLab CI.",
+    "notes.3.desc":
+      "Mencegah regresi di Android dan iOS menggunakan otomasi pengujian dan pipeline GitLab CI.",
     "notes.readMore": "Baca Catatan →",
     "contact.eyebrow": "[●] KONTAK CEPAT",
     "contact.title": "Mulai diskusi teknis.",
     "contact.desc":
       "Tersedia untuk diskusi arsitektur frontend & mobile, kepemimpinan teknis, atau kolaborasi produk.",
     "contact.curlTitle": "ENDPOINT KONTAK CURL",
-    "footer.tagline": "Portofolio Neo-Brutalisme & Datasheet Rekayasa — Rauf Pratama (Jakarta, Indonesia).",
+    "footer.tagline":
+      "Portofolio Neo-Brutalisme & Datasheet Rekayasa — Rauf Pratama (Jakarta, Indonesia).",
     "footer.nav": "Navigasi",
     "footer.connect": "Koneksi",
     "footer.copy": "© 2026 RAUF PRATAMA — SEMUA SISTEM BEROPERASI NORMAL",
@@ -125,7 +139,8 @@ export const i18n = {
     "btn.copy": "Copy",
     "btn.copied": "Copied ✓",
     "btn.copySnippet": "Copy snippet",
-    "sandbox.prompt": "Select a quick prompt to inspect the engineering profile:",
+    "sandbox.prompt":
+      "Select a quick prompt to inspect the engineering profile:",
     "sandbox.btn.arch": "Web & Mobile Architecture",
     "sandbox.btn.stack": "Core Tech Stack",
     "sandbox.btn.exp": "Work Experience",
@@ -134,7 +149,8 @@ export const i18n = {
     "metrics.oss": "TypeScript Core Specialization",
     "expertise.eyebrow": "[◇] CAPABILITY MATRIX",
     "expertise.title": "Core Expertise",
-    "expertise.subtitle": "6 core engineering domains for production web & mobile systems.",
+    "expertise.subtitle":
+      "6 core engineering domains for production web & mobile systems.",
     "expertise.1.title": "Frontend Architecture",
     "expertise.1.desc":
       "Defining scalable frontend code structures, monorepo setups, and React + TypeScript component systems.",
@@ -145,36 +161,47 @@ export const i18n = {
     "expertise.3.desc":
       "Leading frontend squads, breaking down product specs into Jira tasks, mentoring engineers, and reviewing code.",
     "expertise.4.title": "UI Systems & Styling",
-    "expertise.4.desc": "Crafting consistent interfaces using Material UI, Ant Design, PrimeReact, Emotion, and SCSS.",
+    "expertise.4.desc":
+      "Crafting consistent interfaces using Material UI, Ant Design, PrimeReact, Emotion, and SCSS.",
     "expertise.5.title": "Testing & CI/CD Automation",
     "expertise.5.desc":
       "Writing unit & UI tests to catch malfunctions early and automating deployments via GitLab & GitHub.",
     "expertise.6.title": "API, Auth & Payments",
     "expertise.6.desc":
-      "Integrating RESTful APIs, GraphQL, Node.js, OAuth 2.0 authentication, and payment gateways like OVO.",
+      "Integrating RESTful APIs, GraphQL, Node.js, OAuth 2.0 authentication, and payment gateways like Xendit and Doku.",
     "projects.eyebrow": "[◆] PRODUCTION CASE STUDIES",
     "projects.title": "Featured Projects & SDK",
-    "projects.subtitle": "Production web & mobile case studies with interactive code previews.",
-    "projects.1.tag": "PROJECT 01 // FINTECH & MONOREPO",
+    "projects.subtitle":
+      "Production web & mobile case studies with interactive code previews.",
+    "projects.1.tag": "PROJECT 01 // CAR DEALER & FINTECH",
     "projects.1.desc":
-      "Initiated and built the internal Petty Cash finance frontend at SiCepat Ekspres using React, TypeScript monorepo, Material UI, Ant Design, and Emotion.",
-    "projects.2.tag": "PROJECT 02 // MOBILE COMMERCE",
+      "broom.id's mobile app for used-car dealers: manage car inventory, verify showrooms and units, sell to other showrooms, and unlock extra capital through Broom Buyback.",
+    "projects.2.tag": "PROJECT 02 // FINTECH & MONOREPO",
     "projects.2.desc":
-      "Shipped Wizy self pick-up app (App Store & Google Play, React Native 0.60, Redux, OAuth 2.0, OVO) and Qalboo mobile apps with automated unit/UI tests and CI/CD.",
+      "Initiated and built the internal Petty Cash finance frontend at SiCepat Ekspres using React, TypeScript monorepo, Material UI, Ant Design, and Emotion.",
+    "projects.3.tag": "PROJECT 03 // MOBILE COMMERCE",
+    "projects.3.desc":
+      "Shipped Wizy self pick-up app (App Store & Google Play, React Native 0.60, Redux, OAuth 2.0, Xendit, Doku) and Qalboo mobile apps with automated unit/UI tests and CI/CD.",
+    "projects.4.tag": "PROJECT 04 // INTERNAL TOOL",
+    "projects.4.desc":
+      "Internal Next.js web app that runs back-office processes and generates operational reports from a single dashboard, backed by a BFF (Backend for Frontend) layer and automated CI/CD deployments.",
     "terminal.title": "Terminal Output",
     "arch.eyebrow": "[▲] ENGINEERING DATASHEET",
     "arch.title": "Technical Specs & Architecture",
-    "arch.subtitle": "Verified technology matrix & application delivery topology.",
+    "arch.subtitle":
+      "Verified technology matrix & application delivery topology.",
     "arch.th.param": "Parameter",
     "arch.th.measured": "Core Stack",
     "arch.th.baseline": "Scope / Target",
-    "arch.note1.desc": "Unified code structure for web & mobile engineering squads.",
+    "arch.note1.desc":
+      "Unified code structure for web & mobile engineering squads.",
     "arch.note2.desc": "Automated unit & UI tests before production releases.",
     "arch.ascii.title": "ASCII ARCHITECTURE // WEB, MOBILE & CI/CD",
     "exp.eyebrow": "[■] CAREER & RELEASE LOG",
     "exp.title": "Experience Changelog",
-    "exp.subtitle": "7+ years across web, mobile engineering, and technical leadership.",
-    "exp.1.period": "DEC 2023 — PRESENT",
+    "exp.subtitle":
+      "7+ years across web, mobile engineering, and technical leadership.",
+    "exp.1.period": "JUL 2023 — DEC 2026",
     "exp.1.desc":
       "Leading frontend development, refining product requirements, mentoring senior & junior engineers, breaking down Jira tasks, compiling monthly performance reports, and researching new tech (previously Senior Frontend Developer Jul–Dec 2023).",
     "exp.2.desc":
@@ -182,28 +209,31 @@ export const i18n = {
     "exp.3.desc":
       "Initiated and built the Petty Cash finance app frontend using React, TypeScript, monorepo, Material UI, PrimeReact, Ant Design, Emotion, SCSS, and interviewed frontend candidates.",
     "exp.4.desc":
-      "Built Wizy self pick-up app on App Store & Google Play (React Native 0.60, Redux, OAuth 2.0, OVO), Delos Irvins back-office, Eatsy queue system, and GOAPP commerce platform.",
+      "Built Wizy self pick-up app on App Store & Google Play (React Native 0.60, Redux, OAuth 2.0, Xendit, Doku), Delos Irvins back-office, Eatsy queue system, and GOAPP commerce platform.",
     "notes.eyebrow": "[▲] TECHNICAL WRITING & NOTES",
     "notes.title": "Engineering Notes",
-    "notes.subtitle": "Practical notes on frontend architecture, React Native, and team leadership.",
+    "notes.subtitle":
+      "Practical notes on frontend architecture, React Native, and team leadership.",
     "notes.1.meta": "DEC 2026 // 8 MIN READ",
     "notes.1.title": "Scaling Frontend Teams with Monorepo & Code Standards",
     "notes.1.desc":
       "Structuring shared codebases, breaking down product specs into Jira tasks, and maintaining quality via code reviews.",
     "notes.2.meta": "OCT 2026 // 6 MIN READ",
-    "notes.2.title": "Shipping React Native Apps with OAuth 2.0 & OVO",
+    "notes.2.title": "Shipping React Native Apps with OAuth 2.0, Xendit & Doku",
     "notes.2.desc":
       "Lessons from launching self pick-up apps to App Store & Google Play with Redux, RESTful APIs, and payment gateways.",
     "notes.3.meta": "AUG 2026 // 10 MIN READ",
     "notes.3.title": "Automating Unit & UI Tests in Mobile CI/CD",
-    "notes.3.desc": "Preventing regressions across Android and iOS using automated test suites and GitLab CI pipelines.",
+    "notes.3.desc":
+      "Preventing regressions across Android and iOS using automated test suites and GitLab CI pipelines.",
     "notes.readMore": "Read Note →",
     "contact.eyebrow": "[●] QUICK START CONTACT",
     "contact.title": "Start a technical conversation.",
     "contact.desc":
       "Available for frontend & mobile architecture discussions, technical leadership, or product collaboration.",
     "contact.curlTitle": "CURL CONTACT ENDPOINT",
-    "footer.tagline": "Neo-Brutalism & Engineering Datasheet Portfolio — Rauf Pratama (Jakarta, Indonesia).",
+    "footer.tagline":
+      "Neo-Brutalism & Engineering Datasheet Portfolio — Rauf Pratama (Jakarta, Indonesia).",
     "footer.nav": "Navigation",
     "footer.connect": "Connect",
     "footer.copy": "© 2026 RAUF PRATAMA — ALL SYSTEMS OPERATIONAL",
@@ -222,16 +252,20 @@ export const queryButtons: { key: QueryKey; icon: string }[] = [
 
 export const sandboxResponses: Record<Lang, Record<QueryKey, string>> = {
   id: {
-    arch: "> query --target=frontend-architecture\n[✓] Web: React, TypeScript, Monorepo & Sistem Desain\n[✓] Mobile: React Native (iOS/Android), Redux, OAuth 2.0\n[✓] Kualitas: Unit & UI Testing, CI/CD (GitLab/GitHub)",
+    arch:
+      "> query --target=frontend-architecture\n[✓] Web: React, TypeScript, Monorepo & Sistem Desain\n[✓] Mobile: React Native (iOS/Android), Redux, OAuth 2.0\n[✓] Kualitas: Unit & UI Testing, CI/CD (GitLab/GitHub)",
     stack:
       "> query --target=tech-stack\n[✓] Bahasa: TypeScript, JavaScript (ES6+), Node.js\n[✓] Framework: React, React Native, GraphQL, REST APIs\n[✓] UI & Perkakas: Material UI, Ant Design, Emotion, SCSS, Jira",
-    exp: "> query --target=career-summary\n[✓] Des 2023–Sekarang: Technical Lead @ broom.id\n[✓] 2020–2023: Senior Frontend / Mobile @ KlikDokter, Qalboo, SiCepat\n[✓] 2019–2020: Mobile & Frontend Dev @ Wizy, Eatsy, Delos, GOAPP",
+    exp:
+      "> query --target=career-summary\n[✓] Des 2023–Sekarang: Technical Lead @ broom.id\n[✓] 2020–2023: Senior Frontend / Mobile @ KlikDokter, Qalboo, SiCepat\n[✓] 2019–2020: Mobile & Frontend Dev @ Wizy, Eatsy, Delos, GOAPP",
   },
   en: {
-    arch: "> query --target=frontend-architecture\n[✓] Web: React, TypeScript, Monorepo & Design Systems\n[✓] Mobile: React Native (iOS/Android), Redux, OAuth 2.0\n[✓] Quality: Unit & UI Testing, CI/CD (GitLab/GitHub)",
+    arch:
+      "> query --target=frontend-architecture\n[✓] Web: React, TypeScript, Monorepo & Design Systems\n[✓] Mobile: React Native (iOS/Android), Redux, OAuth 2.0\n[✓] Quality: Unit & UI Testing, CI/CD (GitLab/GitHub)",
     stack:
       "> query --target=tech-stack\n[✓] Languages: TypeScript, JavaScript (ES6+), Node.js\n[✓] Frameworks: React, React Native, GraphQL, REST APIs\n[✓] UI & Tooling: Material UI, Ant Design, Emotion, SCSS, Jira",
-    exp: "> query --target=career-summary\n[✓] Dec 2023–Present: Technical Lead @ broom.id\n[✓] 2020–2023: Senior Frontend / Mobile @ KlikDokter, Qalboo, SiCepat\n[✓] 2019–2020: Mobile & Frontend Dev @ Wizy, Eatsy, Delos, GOAPP",
+    exp:
+      "> query --target=career-summary\n[✓] Dec 2023–Present: Technical Lead @ broom.id\n[✓] 2020–2023: Senior Frontend / Mobile @ KlikDokter, Qalboo, SiCepat\n[✓] 2019–2020: Mobile & Frontend Dev @ Wizy, Eatsy, Delos, GOAPP",
   },
 };
 
@@ -246,15 +280,27 @@ export const expertise = ["◇", "◆", "●", "◐", "◊", "▣"];
 export const projects = [
   {
     n: 1,
+    meta: "MOBILE // RN",
+    title: "Broom Dealer App",
+    tags: ["React / TS", "iOS", "Android"],
+  },
+  {
+    n: 2,
     meta: "MONOREPO // REACT",
     title: "SiCepat Petty Cash Platform",
     tags: ["React / TS", "Monorepo", "MUI / AntD"],
   },
   {
-    n: 2,
+    n: 3,
     meta: "iOS & ANDROID // RN",
     title: "Wizy & Qalboo Mobile Apps",
-    tags: ["React Native", "Redux / OAuth 2.0", "OVO / GitLab CI"],
+    tags: ["React Native", "Redux / OAuth 2.0", "Xendit / Doku / GitLab CI"],
+  },
+  {
+    n: 4,
+    meta: "WEB // NEXT.JS",
+    title: "Gearbox",
+    tags: ["Next.js", "AntD", "Tailwind", "BFF", "CI/CD"],
   },
 ] as const;
 
@@ -294,13 +340,13 @@ Compiling monthly squad performance report... ✓ Ready
     label: "React Native",
     code: `// Wizy & Qalboo — React Native (iOS & Android)
 import { useDispatch } from "react-redux";
-import { authorizeOAuth2, checkoutWithOVO } from "@rauf-sys/mobile-sdk";
+import { authorizeOAuth2, checkoutWithXendit } from "@rauf-sys/mobile-sdk";
 
 const session = await authorizeOAuth2({ provider: "oauth2", platform: "ios" });
-const receipt = await checkoutWithOVO({ orderId: "WZY-4092", token: session.jwt });`,
+const receipt = await checkoutWithXendit({ orderId: "WZY-4092", token: session.jwt });`,
     terminal: `$ npx react-native run-ios --scheme WizyProd
 Authorizing OAuth 2.0 session... ✓ Token verified
-Initializing Redux store & OVO payment gateway... ✓ Ready
+Initializing Redux store & Xendit / Doku payment gateways... ✓ Ready
 Executing mobile UI test suite... ✓ 64/64 assertions passed`,
     badge: "react native 0.60+",
   },
@@ -323,7 +369,7 @@ export const specs = [
   ["Core Stack", "React / RN / TS", "7+ Years Prod"],
   ["Target Platforms", "Web, iOS, Android", "App Store & Play"],
   ["UI & Design Systems", "MUI / AntD / Emotion", "PrimeReact / SCSS"],
-  ["Auth & Payments", "OAuth 2.0 + OVO", "REST & GraphQL"],
+  ["Auth & Payments", "OAuth 2.0 + Xendit / Doku", "REST & GraphQL"],
   ["Leadership & CI/CD", "Technical Lead", "Jira + GitLab CI"],
 ];
 
@@ -337,7 +383,7 @@ export const asciiDiagram = `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
 ▓░                   ▼                     ░▓
 ▓░  ┌────────── INTEGRATION ────────────┐  ░▓
 ▓░  │  RESTful APIs + GraphQL + Node.js │  ░▓
-▓░  │  OAuth 2.0 + OVO Payment Gateway  │  ░▓
+▓░  │  OAuth 2.0 + Xendit/Doku Payments │  ░▓
 ▓░  └───────────────────────────────────┘  ░▓
 ▓░                   ↕ CI/CD & Governance  ░▓
 ▓░  ┌────────── DELIVERY & QA ──────────┐  ░▓
@@ -384,8 +430,10 @@ export const notes = [
   { n: 3, icon: "◇" },
 ] as const;
 
-export const curlCommand = `curl -X POST https://api.raufpratama.dev/v1/contact -d "{\\"email\\":\\"you@company.com\\"}"`;
+export const curlCommand =
+  `curl -X POST https://api.raufpratama.dev/v1/contact -d "{\\"email\\":\\"you@company.com\\"}"`;
 
-export const curlDisplay = `$ curl -X POST https://api.raufpratama.dev/v1/contact \\
+export const curlDisplay =
+  `$ curl -X POST https://api.raufpratama.dev/v1/contact \\
   -H "Content-Type: application/json" \\
   -d '{"topic": "frontend-lead-role", "ping": true}'`;
