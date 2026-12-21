@@ -1,26 +1,158 @@
 @import "tailwindcss";
 
+/* Theme values from the Stitch exports. Light = default, dark = [data-theme="dark"]. */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --surface: #f0f0f0;
+  --surface-lowest: #ffffff;
+  --surface-low: #e4e4e4;
+  --on-surface: #1a1a1a;
+  --on-surface-variant: #333333;
+  --outline: #1a1a1a;
+  --outline-strong: #1a1a1a;
+  --selected: #333333;
+  --on-selected: #f0f0f0;
+  --terminal: #1a1a1a;
+  --on-terminal: #f0f0f0;
+  --on-terminal-muted: #a3a3a3;
+  --shadow-color: #1a1a1a;
+  --btn-shadow-color: #1a1a1a;
+  --badge-shadow: 4px 4px 0 #1a1a1a;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --surface: #1a1a1a;
+  --surface-lowest: #242424;
+  --surface-low: #333333;
+  --on-surface: #f0f0f0;
+  --on-surface-variant: #b8b8b8;
+  --outline: #333333;
+  --outline-strong: #f0f0f0;
+  --selected: #ff3d00;
+  --on-selected: #1a1a1a;
+  --terminal: #111111;
+  --on-terminal: #f0f0f0;
+  --on-terminal-muted: #a3a3a3;
+  --shadow-color: #ff3d00;
+  --btn-shadow-color: #f0f0f0;
+  --badge-shadow: 6px 6px 0 #f0f0f0;
+  color-scheme: dark;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-surface: var(--surface);
+  --color-surface-lowest: var(--surface-lowest);
+  --color-surface-low: var(--surface-low);
+  --color-on-surface: var(--on-surface);
+  --color-on-surface-variant: var(--on-surface-variant);
+  --color-outline: var(--outline);
+  --color-outline-strong: var(--outline-strong);
+  --color-selected: var(--selected);
+  --color-on-selected: var(--on-selected);
+  --color-terminal: var(--terminal);
+  --color-on-terminal: var(--on-terminal);
+  --color-on-terminal-muted: var(--on-terminal-muted);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@theme {
+  /* Orange accent: same in both themes */
+  --color-primary: #ff3d00;
+  --color-on-primary: #1a1a1a;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+
+  --text-display-lg: 56px;
+  --text-display-lg--line-height: 60px;
+  --text-display-lg--letter-spacing: -1.5px;
+  --text-display-lg--font-weight: 700;
+  --text-display-sm: 32px;
+  --text-display-sm--line-height: 36px;
+  --text-display-sm--letter-spacing: -0.75px;
+  --text-display-sm--font-weight: 700;
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 42px;
+  --text-headline-lg--letter-spacing: -0.75px;
+  --text-headline-lg--font-weight: 600;
+  --text-headline-sm: 24px;
+  --text-headline-sm--line-height: 30px;
+  --text-headline-sm--letter-spacing: -0.5px;
+  --text-headline-sm--font-weight: 600;
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 32px;
+  --text-headline-md--letter-spacing: -0.4px;
+  --text-headline-md--font-weight: 600;
+  --text-title-md: 18px;
+  --text-title-md--line-height: 26px;
+  --text-title-md--letter-spacing: -0.2px;
+  --text-title-md--font-weight: 600;
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 26px;
+  --text-body-md: 14px;
+  --text-body-md--line-height: 22px;
+  --text-mono-lg: 28px;
+  --text-mono-lg--line-height: 34px;
+  --text-mono-lg--letter-spacing: -0.5px;
+  --text-mono-lg--font-weight: 600;
+  --text-mono-md: 14px;
+  --text-mono-md--line-height: 22px;
+  --text-mono-md--font-weight: 500;
+  --text-mono-sm: 12px;
+  --text-mono-sm--line-height: 18px;
+  --text-mono-sm--letter-spacing: 0.2px;
+  --text-mono-sm--font-weight: 500;
+  --text-label-lg: 13px;
+  --text-label-lg--line-height: 18px;
+  --text-label-lg--letter-spacing: 0.4px;
+  --text-label-lg--font-weight: 600;
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.6px;
+  --text-label-sm--font-weight: 500;
+}
+
+html {
+  background: var(--surface);
+  color: var(--on-surface);
+}
+
+::selection {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.nb-shadow {
+  box-shadow: 4px 4px 0 var(--shadow-color);
+}
+.nb-shadow-lg {
+  box-shadow: 6px 6px 0 var(--shadow-color);
+}
+.nb-shadow-accent {
+  box-shadow: var(--badge-shadow);
+}
+.nb-btn {
+  box-shadow: 3px 3px 0 var(--btn-shadow-color);
+  transition:
+    transform 100ms ease-out,
+    box-shadow 100ms ease-out;
+}
+.nb-btn:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--btn-shadow-color);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  .nb-btn,
+  .nb-btn:hover {
+    transition: none;
+    transform: none;
+  }
 }
