@@ -70,7 +70,7 @@ export const i18n = {
       "Mengembangkan aplikasi mobile Qalboo untuk Android & iOS dengan React Native, dilengkapi unit/UI test dan otomasi CI/CD lewat GitLab.",
     "projects.4.tag": "PROYEK 04 // INTERNAL TOOL",
     "projects.4.desc":
-      "Aplikasi web internal berbasis Next.js untuk menjalankan proses back-office dan menyusun laporan operasional dalam satu dashboard, dengan lapisan BFF (Backend for Frontend) dan deployment otomatis lewat CI/CD.",
+      "Aplikasi web internal berbasis Next.js untuk menjalankan proses back-office dan menyusun laporan operasional dalam satu dashboard, dengan integrasi payment gateway Xendit dan Doku, lapisan BFF (Backend for Frontend), serta deployment otomatis lewat CI/CD. Dikembangkan dengan workflow AI menggunakan Claude & Codex.",
     "projects.private": "[■] TOOL INTERNAL — PRIVAT",
     "terminal.title": "Output Terminal",
     "arch.eyebrow": "[▲] DATASHEET REKAYASA",
@@ -185,7 +185,7 @@ export const i18n = {
       "Built the Qalboo mobile app for Android & iOS with React Native, backed by automated unit/UI tests and GitLab CI/CD pipelines.",
     "projects.4.tag": "PROJECT 04 // INTERNAL TOOL",
     "projects.4.desc":
-      "Internal Next.js web app that runs back-office processes and generates operational reports from a single dashboard, backed by a BFF (Backend for Frontend) layer and automated CI/CD deployments.",
+      "Internal Next.js web app that runs back-office processes and generates operational reports from a single dashboard, with Xendit and Doku payment gateway integrations, a BFF (Backend for Frontend) layer, and automated CI/CD deployments. Built with an AI-assisted workflow using Claude & Codex.",
     "projects.private": "[■] INTERNAL TOOL — PRIVATE",
     "terminal.title": "Terminal Output",
     "arch.eyebrow": "[▲] ENGINEERING DATASHEET",
@@ -316,7 +316,7 @@ export const projects: {
     n: 4,
     meta: "WEB // NEXT.JS",
     title: "Gearbox",
-    tags: ["Next.js", "AntD", "Tailwind", "BFF", "CI/CD"],
+    tags: ["Next.js", "AntD", "Tailwind", "BFF", "Xendit / Doku", "CI/CD", "Claude / Codex"],
   },
 ];
 
