@@ -472,6 +472,25 @@ function Projects() {
                   </span>
                 ))}
               </div>
+              {p.links ? (
+                <div className="flex flex-wrap gap-3">
+                  {p.links.map((l) => (
+                    <a
+                      key={l.href}
+                      href={l.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="border-2 border-outline-strong bg-surface px-3 py-2 font-mono text-label-sm uppercase text-on-surface transition-colors hover:bg-primary hover:text-on-primary"
+                    >
+                      {l.label} ↗
+                    </a>
+                  ))}
+                </div>
+              ) : (
+                <span className="font-mono text-label-sm uppercase text-on-surface-variant">
+                  {t("projects.private")}
+                </span>
+              )}
             </article>
           ))}
         </div>

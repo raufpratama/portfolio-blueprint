@@ -67,10 +67,11 @@ export const i18n = {
       "Menginisiasi dan membangun frontend aplikasi keuangan internal Petty Cash di SiCepat Ekspres menggunakan React, TypeScript monorepo, Material UI, Ant Design, dan Emotion.",
     "projects.3.tag": "PROYEK 03 // MOBILE COMMERCE",
     "projects.3.desc":
-      "Merilis aplikasi self pick-up Wizy (App Store & Google Play, React Native 0.60, Redux, OAuth 2.0, Xendit, Doku) serta aplikasi mobile Qalboo dengan unit/UI test dan otomasi CI/CD.",
+      "Mengembangkan aplikasi mobile Qalboo untuk Android & iOS dengan React Native, dilengkapi unit/UI test dan otomasi CI/CD lewat GitLab.",
     "projects.4.tag": "PROYEK 04 // INTERNAL TOOL",
     "projects.4.desc":
       "Aplikasi web internal berbasis Next.js untuk menjalankan proses back-office dan menyusun laporan operasional dalam satu dashboard, dengan lapisan BFF (Backend for Frontend) dan deployment otomatis lewat CI/CD.",
+    "projects.private": "[■] TOOL INTERNAL — PRIVAT",
     "terminal.title": "Output Terminal",
     "arch.eyebrow": "[▲] DATASHEET REKAYASA",
     "arch.title": "Spesifikasi Teknis & Arsitektur",
@@ -181,10 +182,11 @@ export const i18n = {
       "Initiated and built the internal Petty Cash finance frontend at SiCepat Ekspres using React, TypeScript monorepo, Material UI, Ant Design, and Emotion.",
     "projects.3.tag": "PROJECT 03 // MOBILE COMMERCE",
     "projects.3.desc":
-      "Shipped Wizy self pick-up app (App Store & Google Play, React Native 0.60, Redux, OAuth 2.0, Xendit, Doku) and Qalboo mobile apps with automated unit/UI tests and CI/CD.",
+      "Built the Qalboo mobile app for Android & iOS with React Native, backed by automated unit/UI tests and GitLab CI/CD pipelines.",
     "projects.4.tag": "PROJECT 04 // INTERNAL TOOL",
     "projects.4.desc":
       "Internal Next.js web app that runs back-office processes and generates operational reports from a single dashboard, backed by a BFF (Backend for Frontend) layer and automated CI/CD deployments.",
+    "projects.private": "[■] INTERNAL TOOL — PRIVATE",
     "terminal.title": "Terminal Output",
     "arch.eyebrow": "[▲] ENGINEERING DATASHEET",
     "arch.title": "Technical Specs & Architecture",
@@ -277,12 +279,25 @@ export const metrics: { value: string; label: I18nKey }[] = [
 
 export const expertise = ["◇", "◆", "●", "◐", "◊", "▣"];
 
-export const projects = [
+export type ProjectLink = { label: string; href: string };
+
+export const projects: {
+  n: 1 | 2 | 3 | 4;
+  meta: string;
+  title: string;
+  tags: string[];
+  links?: ProjectLink[];
+}[] = [
   {
     n: 1,
     meta: "MOBILE // RN",
     title: "Broom Dealer App",
     tags: ["React / TS", "iOS", "Android"],
+    links: [
+      { label: "broom.id", href: "https://www.broom.id/" },
+      { label: "App Store", href: "https://apps.apple.com/id/app/broom-id/id1642251400" },
+      { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.broomdealerapp&hl=en" },
+    ],
   },
   {
     n: 2,
@@ -293,8 +308,9 @@ export const projects = [
   {
     n: 3,
     meta: "iOS & ANDROID // RN",
-    title: "Wizy & Qalboo Mobile Apps",
-    tags: ["React Native", "Redux / OAuth 2.0", "Xendit / Doku / GitLab CI"],
+    title: "Qalboo Mobile App",
+    tags: ["React Native", "Unit / UI Test", "GitLab CI/CD"],
+    links: [{ label: "qalboo.app", href: "https://www.qalboo.app/" }],
   },
   {
     n: 4,
@@ -302,7 +318,7 @@ export const projects = [
     title: "Gearbox",
     tags: ["Next.js", "AntD", "Tailwind", "BFF", "CI/CD"],
   },
-] as const;
+];
 
 export type CodeTab = "ts" | "rn" | "node";
 
@@ -338,16 +354,15 @@ Compiling monthly squad performance report... ✓ Ready
   {
     key: "rn",
     label: "React Native",
-    code: `// Wizy & Qalboo — React Native (iOS & Android)
-import { useDispatch } from "react-redux";
-import { authorizeOAuth2, checkoutWithXendit } from "@rauf-sys/mobile-sdk";
+    code: `// Qalboo — React Native (iOS & Android)
+import { render, fireEvent } from "@testing-library/react-native";
+import { HomeScreen } from "@qalboo/mobile/screens";
 
-const session = await authorizeOAuth2({ provider: "oauth2", platform: "ios" });
-const receipt = await checkoutWithXendit({ orderId: "WZY-4092", token: session.jwt });`,
-    terminal: `$ npx react-native run-ios --scheme WizyProd
-Authorizing OAuth 2.0 session... ✓ Token verified
-Initializing Redux store & Xendit / Doku payment gateways... ✓ Ready
-Executing mobile UI test suite... ✓ 64/64 assertions passed`,
+const screen = render(<HomeScreen />);
+fireEvent.press(screen.getByText("Mulai"));`,
+    terminal: `$ npx react-native run-ios --scheme QalbooProd
+Running unit & UI test suite... ✓ 64/64 assertions passed
+Triggering GitLab CI/CD pipeline... ✓ Android & iOS builds ready`,
     badge: "react native 0.60+",
   },
   {
