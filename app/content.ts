@@ -257,7 +257,7 @@ export const sandboxResponses: Record<Lang, Record<QueryKey, string>> = {
     stack:
       "> query --target=tech-stack\n[✓] Bahasa: TypeScript, JavaScript (ES6+), Node.js\n[✓] Framework: React, React Native, GraphQL, REST APIs\n[✓] UI & Perkakas: Material UI, Ant Design, Emotion, SCSS, Jira",
     exp:
-      "> query --target=career-summary\n[✓] Des 2023–Sekarang: Technical Lead @ broom.id\n[✓] 2020–2023: Senior Frontend / Mobile @ KlikDokter, Qalboo, SiCepat\n[✓] 2019–2020: Mobile & Frontend Dev @ Wizy, Eatsy, Delos, GOAPP",
+      "> query --target=career-summary\n[✓] Jul 2023–Des 2026: Technical Lead @ broom.id\n[✓] 2020–2023: Senior Frontend / Mobile @ KlikDokter, Qalboo, SiCepat\n[✓] 2019–2020: Mobile & Frontend Dev @ Wizy, Eatsy, Delos, GOAPP",
   },
   en: {
     arch:
@@ -265,7 +265,7 @@ export const sandboxResponses: Record<Lang, Record<QueryKey, string>> = {
     stack:
       "> query --target=tech-stack\n[✓] Languages: TypeScript, JavaScript (ES6+), Node.js\n[✓] Frameworks: React, React Native, GraphQL, REST APIs\n[✓] UI & Tooling: Material UI, Ant Design, Emotion, SCSS, Jira",
     exp:
-      "> query --target=career-summary\n[✓] Dec 2023–Present: Technical Lead @ broom.id\n[✓] 2020–2023: Senior Frontend / Mobile @ KlikDokter, Qalboo, SiCepat\n[✓] 2019–2020: Mobile & Frontend Dev @ Wizy, Eatsy, Delos, GOAPP",
+      "> query --target=career-summary\n[✓] Jul 2023–Dec 2026: Technical Lead @ broom.id\n[✓] 2020–2023: Senior Frontend / Mobile @ KlikDokter, Qalboo, SiCepat\n[✓] 2019–2020: Mobile & Frontend Dev @ Wizy, Eatsy, Delos, GOAPP",
   },
 };
 

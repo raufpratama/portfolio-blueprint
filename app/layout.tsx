@@ -14,10 +14,37 @@ const jetbrains = JetBrains_Mono({
   weight: ["400", "500", "600", "700"],
 });
 
+// Absolute base for share-image URLs. Set SITE_URL for a custom domain;
+// on Vercel it falls back to the production domain.
+const siteUrl =
+  process.env.SITE_URL ??
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : "http://localhost:3000");
+
+const title = "Rauf Pratama — Technical Lead & Frontend / Mobile Engineer";
+const description =
+  "Technical Lead and Frontend / Mobile Engineer with 7+ years building web and mobile apps with React, React Native and TypeScript.";
+
+// Share images come from app/opengraph-image.jpg and app/twitter-image.jpg.
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: "rauf.sys — Technical Lead & Frontend / Mobile Engineer",
-  description:
-    "Rauf Pratama — Technical Lead and Frontend / Mobile Engineer with 7+ years building web and mobile apps with React, React Native and TypeScript.",
+  description: `Rauf Pratama — ${description}`,
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: "rauf.sys",
+    title,
+    description,
+    locale: "id_ID",
+    alternateLocale: ["en_US"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+  },
 };
 
 export const viewport: Viewport = {
